@@ -1,0 +1,11 @@
+{
+    "name": "com.github.oldcbk.utils",
+    "version": "1.0.0",
+    "displayName": "Utils",
+    "unity": "2022.3",
+    "description": "",
+    "author": {
+        "name": "oldcbk",
+        "email": "1804488625@qq.com"
+    }
+}
